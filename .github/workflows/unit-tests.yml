@@ -43,7 +43,7 @@ jobs:
     strategy:
       matrix:
         cfg_release_channel: [ "stable" ]
-        os: [ "ubuntu-latest", "macos-latest" ]
+        os: [ "ubuntu-22.04", "macos-latest" ]
 
     steps:
       # Checks-out your repository under $GITHUB_WORKSPACE, so your job can access it
