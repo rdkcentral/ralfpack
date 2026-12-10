@@ -289,8 +289,9 @@
               "pattern": "^\\d+[GMKBgmkb]?$"
             }
           },
-          "required": [
-            "system"
+          "anyOf": [
+            { "required": ["system"] },
+            { "required": ["gpu"] }
           ]
         },
         "urn:rdk:config:storage": {
